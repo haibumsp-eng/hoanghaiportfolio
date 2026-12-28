@@ -777,9 +777,12 @@
        back drop away and the paper rises with the description. */
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 40px 28px;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 40px 20px;
       margin-bottom: 48px;
+    }
+    @media (max-width: 1400px) {
+      .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     .sfolder {
@@ -809,6 +812,7 @@
     .services-section.is-visible .sfolder:nth-child(2) { transition-delay: 70ms; }
     .services-section.is-visible .sfolder:nth-child(3) { transition-delay: 140ms; }
     .services-section.is-visible .sfolder:nth-child(4) { transition-delay: 210ms; }
+    .services-section.is-visible .sfolder:nth-child(5) { transition-delay: 280ms; }
 
     .sfolder:focus-visible { outline: 2px solid var(--amber); outline-offset: 6px; border-radius: 20px; }
 
@@ -4015,6 +4019,22 @@
         <span class="sfolder-cta">Click here <span aria-hidden="true">↗</span></span>
       </span>
     </button>
+    <button type="button" class="sfolder" aria-expanded="false" style="--sf-bg:var(--c-cream); --sf-fg:var(--c-forest); --sf-acc:var(--c-orange);">
+      <span class="sfolder-back" aria-hidden="true"></span>
+      <span class="sfolder-paper">
+        <span class="sfolder-paper-head"><span>05 · Motion design</span><span>Animation</span></span>
+        <span class="sfolder-body">
+          <span class="sf-boxes"><span class="sf-box" style="--k:0"><i>01</i>Explainers</span><span class="sf-box" style="--k:1"><i>02</i>Data profiles</span><span class="sf-box" style="--k:2"><i>03</i>App promos</span></span>
+          <span class="sf-note">Screens, stats and steps, set in motion</span>
+          <span class="sf-claim">Animation that makes a <b>product or a number</b> easy to follow.</span>
+        </span>
+      </span>
+      <span class="sfolder-front" aria-hidden="true">
+        <span class="sfolder-num">05</span>
+        <span class="sfolder-title">Motion design</span>
+        <span class="sfolder-cta">Click here <span aria-hidden="true">↗</span></span>
+      </span>
+    </button>
   </div>
 
   <div class="tools-row">
@@ -4653,6 +4673,7 @@
     <button class="filter-pill" data-filter="sports highlights">Sports highlights</button>
     <button class="filter-pill" data-filter="brand film">Brand film</button>
     <button class="filter-pill" data-filter="viral video">Viral video</button>
+    <button class="filter-pill" data-filter="motion design">Motion design</button>
   </div>
 
   <div class="carousel-wrap">
@@ -4898,6 +4919,43 @@
       ytId: 'Va-jQhMFU18',
       embedUrl: 'https://www.youtube.com/embed/Va-jQhMFU18',
       fbUrl: 'https://www.facebook.com/share/v/18fWbhHFno/',
+    },
+    {
+      id: 16, category: 'motion design',
+      brand: 'Junsport Elite Tournament',
+      title: 'JET Player Profile',
+      intro: 'A vertical motion piece that turns a player card and season stats into an animated profile.',
+      stats: [{ v: 'Motion Graphic', l: 'Format' }],
+      duration: '', ratio: '9:16',
+      color: '#8FB4FF', bg: 'rgb(143 180 255 / 0.15)', thumbBg: '#0A0F1F',
+      ytId: '4M5h3XXeMKQ',
+      embedUrl: 'https://www.youtube.com/embed/4M5h3XXeMKQ',
+      ytUrl: 'https://www.youtube.com/watch?v=4M5h3XXeMKQ',
+    },
+    {
+      id: 17, category: 'motion design',
+      brand: '3PTS',
+      title: 'Hướng dẫn đặt sân 3PTS',
+      intro: 'An animated step-by-step guide showing how to book a court, from picking the court and time slot onwards.',
+      stats: [{ v: 'Motion Graphic', l: 'Format' }],
+      duration: '', ratio: '9:16',
+      color: '#8FB4FF', bg: 'rgb(143 180 255 / 0.15)', thumbBg: '#0A0F1F',
+      ytId: 'ozJcboQw02A',
+      embedUrl: 'https://www.youtube.com/embed/ozJcboQw02A',
+      ytUrl: 'https://www.youtube.com/watch?v=ozJcboQw02A',
+    },
+    {
+      id: 18, category: 'motion design',
+      brand: 'VNSKY',
+      title: 'VnSky x VnShop',
+      intro: 'A motion graphic presenting the SkySale app for VNSKY partners and points of sale: SIM management, subscriber activation and direct selling.',
+      stats: [{ v: 'Motion Graphic', l: 'Format' }],
+      duration: '', ratio: '16:9',
+      color: '#8FB4FF', bg: 'rgb(143 180 255 / 0.15)', thumbBg: '#0A0F1F',
+      thumbImg: 'assets/images/thumb-motion-vnsky.jpg',
+      ytId: 'jRu4iTL0twg',
+      embedUrl: 'https://www.youtube.com/embed/jRu4iTL0twg',
+      ytUrl: 'https://www.youtube.com/watch?v=jRu4iTL0twg',
     },
   ];
 
